@@ -213,7 +213,7 @@ function tr(t){return S.lang==="en"&&EN[t]?EN[t]:t}
 var nodes=[];
 (function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE)$/.test(p.nodeName)||p.closest("#sheet")||!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;return/[\u0600-\u06FF]/.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
  var n;while((n=w.nextNode())){nodes.push({n:n,o:n.nodeValue,k:n.nodeValue.trim(),pad:n.nodeValue.match(/^\s*/)[0]+"|"+n.nodeValue.match(/\s*$/)[0]})}})();
-function applyPage(){var en=S.lang==="en";document.documentElement.lang=en?"en":"ar";document.documentElement.dir=en?"ltr":"rtl";
+function applyPage(){var en=S.lang==="en";["dlPdf","dlLPdf"].forEach(function(i){if($(i))$(i).hidden=!en});document.documentElement.lang=en?"en":"ar";document.documentElement.dir=en?"ltr":"rtl";
   nodes.forEach(function(x){var p=x.pad.split("|");x.n.nodeValue=en&&EN[x.k]?p[0]+EN[x.k]+p[1]:x.o});
   document.title=en?"Free Resume & Cover Letter Builder | ResumeGrad":"أنشئ سيرتك الذاتية وخطاب التقديم مجانًا | ResumeGrad"}
 /* ---------- form ---------- */
