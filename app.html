@@ -1,476 +1,57 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>أنشئ سيرتك الذاتية وخطاب التقديم مجانًا | ResumeGrad</title><meta name="description" content="عبّئ النموذج وشاهد سيرتك مباشرة، ثم حمّلها Word أو PDF بتنسيق ATS. سيرة ذاتية بالعربي والإنجليزي، وخطاب تقديم، بدون حساب."><meta name="keywords" content="منشئ سيرة ذاتية, نموذج سيرة ذاتية, خطاب تقديم, resume builder, CV maker, ATS resume"><link rel="canonical" href="https://resumegrad.com/app.html"><meta property="og:url" content="https://resumegrad.com/app.html"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:site_name" content="ResumeGrad"><meta property="og:title" content="أنشئ سيرتك الذاتية وخطاب التقديم مجانًا | ResumeGrad"><meta property="og:description" content="عبّئ النموذج وشاهد سيرتك مباشرة، ثم حمّلها Word أو PDF بتنسيق ATS. سيرة ذاتية بالعربي والإنجليزي، وخطاب تقديم، بدون حساب."><meta property="og:locale" content="ar_AR"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="أنشئ سيرتك الذاتية وخطاب التقديم مجانًا | ResumeGrad"><meta name="twitter:description" content="عبّئ النموذج وشاهد سيرتك مباشرة، ثم حمّلها Word أو PDF بتنسيق ATS. سيرة ذاتية بالعربي والإنجليزي، وخطاب تقديم، بدون حساب."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%236C4CF5%27/%3E%3Cpolygon points=%2732,8 55,17 32,26 9,17%27 fill=%27%23FFC83D%27/%3E%3Crect x=%2721%27 y=%2733%27 width=%2722%27 height=%2722%27 rx=%273%27 fill=%27white%27/%3E%3C/svg%3E">
-
-<meta name="claude:search" content="Resume builder with an Arabic interface. A person fills in a form (contact details, summary, skills, experience, education) and sees a live one-page, single-column resume preview, then downloads it as a Word file. Light, colorful design. Also known as CV maker or ATS resume generator.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Readex+Pro:wght@400;500;700&display=swap">
-<style>
-:root{--bg:#FFF8EC;--ink:#1F1B3A;--mute:#6B6785;--card:#fff;--line:#EADFC8;--pu:#6C4CF5;--te:#12A38C;--ye:#FFC83D;--co:#FF6B57;--r:18px}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Readex Pro",system-ui,sans-serif;line-height:1.6}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-<style>
-.top{max-width:1180px;margin:0 auto;padding:22px 20px 6px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.logo{font-weight:700;font-size:18px;display:flex;align-items:center;gap:8px}
-.logo i{width:10px;height:10px;border-radius:50%;display:inline-block}
-.badge{background:#FFE3DF;color:#9C2A1B;font-size:12px;padding:3px 10px;border-radius:99px}
-h1{margin:0;font-size:clamp(26px,4vw,42px);line-height:1.3}
-h1,h2,h3,.docs button,.btn,.wm{font-family:'Noto Kufi Arabic','Readex Pro',system-ui,sans-serif}
-.btn,.docs button{font-weight:700}
-h1 mark{background:var(--ye);padding:0 10px;border-radius:10px;color:var(--ink)}
-.sub{margin:10px 0 0;color:var(--mute);font-size:17px;max-width:520px}
-.wm{font-weight:700;font-size:22px;color:var(--ink)}.wm b{color:var(--pu)}
-.hero{max-width:1180px;margin:6px auto 0;padding:0 20px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
-.ht{flex:1 1 440px;min-width:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.chip{font-size:14px;font-weight:500;padding:4px 14px;border-radius:99px;border:2px solid var(--ink)}
-.c1{background:var(--ye)}.c2{background:#C8F2E8}.c3{background:#E5DEFF}
-.art{position:relative;flex:0 1 380px;width:380px;height:250px;margin-inline:auto}
-.blob{position:absolute;inset:10px 20px;background:#E5DEFF;border-radius:46% 54% 40% 60%/55% 45% 55% 45%}
-.paper{position:absolute;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:16px 16px;box-shadow:0 5px 0 var(--ink);width:150px}
-.p1{top:22px;inset-inline-start:96px;transform:rotate(-5deg);height:190px}
-.p2{top:40px;inset-inline-start:200px;transform:rotate(7deg);height:150px;background:#FFFDF8}
-.paper .l{display:block;height:7px;border-radius:4px;background:#D9D5EA;margin-bottom:8px}
-.paper .w60{width:60%}.paper .w80{width:80%}.paper .w50{width:50%}
-.paper .nm{height:12px;width:55%;border-radius:5px;background:var(--pu);margin:0 auto 12px}
-.paper .h{display:block;height:3px;background:var(--ink);margin:10px 0 8px;opacity:.5}
-.cap{position:absolute;top:-6px;inset-inline-start:60px;transform:rotate(-12deg)}
-.stk{position:absolute;font-weight:700;font-size:14px;padding:4px 12px;border-radius:99px;border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink)}
-.s1{bottom:18px;inset-inline-start:40px;background:var(--te);color:#fff;transform:rotate(-6deg)}
-.s2{bottom:6px;inset-inline-end:50px;background:var(--co);color:#fff;transform:rotate(5deg)}
-.ico{width:32px;height:32px;border-radius:10px;border:2px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;flex:none}
-.ico svg{width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.meter{margin-bottom:12px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px}
-.meter .t{display:flex;justify-content:space-between;font-size:13.5px;font-weight:500;margin-bottom:6px}
-.meter .b{height:10px;border-radius:99px;background:#F1EAD8;overflow:hidden}
-.meter .b i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pu),var(--te));border-radius:99px;transition:width .3s}
-.foot{max-width:1180px;margin:0 auto 30px;padding:0 20px;color:var(--mute);font-size:13px;text-align:center}
-body{background-image:radial-gradient(#EFE3C6 1.2px,transparent 1.2px);background-size:22px 22px}
-.card{box-shadow:0 4px 0 var(--line)}
-</style>
-<header>
-<div class="top"><div class="logo" dir="ltr"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#6C4CF5"/><polygon points="32,8 55,17 32,26 9,17" fill="#FFC83D"/><path d="M20 22v6c0 3.2 24 3.2 24 0v-6" fill="none" stroke="#FFC83D" stroke-width="3" stroke-linecap="round"/><rect x="21" y="33" width="22" height="22" rx="3" fill="#fff"/><rect x="25" y="38" width="14" height="2.6" rx="1.3" fill="#6C4CF5"/><rect x="25" y="43" width="14" height="2.6" rx="1.3" fill="#6C4CF5"/><rect x="25" y="48" width="9" height="2.6" rx="1.3" fill="#6C4CF5"/></svg><span class="wm">Resume<b>Grad</b></span></div><span class="badge">نسخة تجريبية</span></div>
-<div class="hero">
- <div class="ht">
-  <h1>اصنع سيرتك الذاتية <mark>في دقائق</mark></h1>
-  <p class="sub">عبّئ بياناتك واحصل على سيرة بتنسيق يقرؤه نظام فرز السير (ATS). بياناتك تبقى في متصفحك ولا تُرسل لأي خادم.</p>
-  <div class="chips"><span class="chip c1">بدون حساب</span><span class="chip c2">عربي وإنجليزي</span><span class="chip c3">بياناتك في متصفحك</span></div>
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>منشئ سيرة ذاتية مجاني ATS بالعربي والإنجليزي | ResumeGrad</title><meta name="description" content="أنشئ سيرتك الذاتية (CV) وخطاب التقديم مجانًا بتنسيق متوافق مع أنظمة ATS، بالعربية أو الإنجليزية، وحمّلها بصيغة Word أو PDF. بدون حساب وبياناتك في متصفحك."><meta name="keywords" content="سيرة ذاتية, منشئ سيرة ذاتية, نموذج سيرة ذاتية, سيرة ذاتية جاهزة, تحميل سيرة ذاتية Word, CV, ATS, سيرة ذاتية بالانجليزي, خطاب تقديم, resume builder, CV maker, ATS resume, cover letter"><link rel="canonical" href="https://resumegrad.com/"><meta property="og:url" content="https://resumegrad.com/"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:site_name" content="ResumeGrad"><meta property="og:title" content="منشئ سيرة ذاتية مجاني ATS بالعربي والإنجليزي | ResumeGrad"><meta property="og:description" content="أنشئ سيرتك الذاتية (CV) وخطاب التقديم مجانًا بتنسيق متوافق مع أنظمة ATS، بالعربية أو الإنجليزية، وحمّلها بصيغة Word أو PDF. بدون حساب وبياناتك في متصفحك."><meta property="og:locale" content="ar_AR"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="منشئ سيرة ذاتية مجاني ATS بالعربي والإنجليزي | ResumeGrad"><meta name="twitter:description" content="أنشئ سيرتك الذاتية (CV) وخطاب التقديم مجانًا بتنسيق متوافق مع أنظمة ATS، بالعربية أو الإنجليزية، وحمّلها بصيغة Word أو PDF. بدون حساب وبياناتك في متصفحك."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%236C4CF5%27/%3E%3Cpolygon points=%2732,8 55,17 32,26 9,17%27 fill=%27%23FFC83D%27/%3E%3Crect x=%2721%27 y=%2733%27 width=%2722%27 height=%2722%27 rx=%273%27 fill=%27white%27/%3E%3C/svg%3E"><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "ResumeGrad", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "inLanguage": ["ar", "en"], "description": "منشئ سيرة ذاتية مجاني بتنسيق متوافق مع أنظمة ATS، بالعربية والإنجليزية، مع تنزيل Word وPDF.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ما هو ATS؟", "acceptedAnswer": {"@type": "Answer", "text": "اختصار Applicant Tracking System، أي «نظام تتبع المتقدمين»: برنامج تستخدمه الشركات لاستقبال السير الذاتية وتخزينها والبحث فيها. يقرأ النص ويوزّعه على حقول (الاسم، الخبرات، التعليم). التنسيق المعقّد، كالجداول والأعمدة المتعددة والصور، قد يجعله يقرأ سيرتك بشكل خاطئ، ولذلك نستخدم تنسيقًا بسيطًا بعمود واحد."}}, {"@type": "Question", "name": "هل الأداة مجانية؟", "acceptedAnswer": {"@type": "Answer", "text": "الأداة مجانية حاليًا. قد تتغير الخطة لاحقًا."}}, {"@type": "Question", "name": "هل تضمن لي مقابلة عمل؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. السيرة الجيدة لا تضمن شيئًا، لكن التنسيق المتوافق يزيل مشاكل شائعة مع أنظمة الفرز."}}, {"@type": "Question", "name": "أين تُحفظ بياناتي؟", "acceptedAnswer": {"@type": "Answer", "text": "في متصفحك فقط، ولا نرسلها لأي خادم."}}]}]</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Readex+Pro:wght@400;500;700&display=swap"><style>body{margin:0}h1,h2,h3{font-family:'Noto Kufi Arabic','Readex Pro',system-ui,sans-serif}a{color:#6C4CF5}a:hover{color:#4B2FD1}html{scroll-behavior:smooth}</style></head><body>
+<div style="min-width:0;background:#FFF8EC;background-image:radial-gradient(#EFE3C6 1.2px,transparent 1.2px);background-size:22px 22px;font-family:'Readex Pro',system-ui,sans-serif;color:#1F1B3A">
+ <div style="max-width:1160px;margin:0 auto;padding:24px 28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+  <a href="index.html" style="text-decoration:none;display:flex;align-items:center;gap:10px;direction:ltr"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#6C4CF5"/><polygon points="32,8 55,17 32,26 9,17" fill="#FFC83D"/><path d="M20 22v6c0 3.2 24 3.2 24 0v-6" fill="none" stroke="#FFC83D" stroke-width="3" stroke-linecap="round"/><rect x="21" y="33" width="22" height="22" rx="3" fill="#fff"/><rect x="25" y="38" width="14" height="2.6" rx="1.3" fill="#6C4CF5"/><rect x="25" y="43" width="14" height="2.6" rx="1.3" fill="#6C4CF5"/><rect x="25" y="48" width="9" height="2.6" rx="1.3" fill="#6C4CF5"/></svg><span style="font-weight:700;font-size:22px;direction:ltr;unicode-bidi:isolate;color:#1F1B3A">Resume<span style="color:#6C4CF5">Grad</span></span></a>
+  <a href="app.html" style="background:#6C4CF5;color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:14px;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A">ابدأ مجانًا</a>
  </div>
- <div class="art" aria-hidden="true">
-  <div class="blob"></div>
-  <div class="paper p2"><i class="l w60"></i><i class="l"></i><i class="l w80"></i><i class="l w50"></i></div>
-  <div class="paper p1"><div class="nm"></div><i class="l"></i><i class="l w80"></i><i class="h"></i><i class="l"></i><i class="l w60"></i><i class="l w80"></i></div>
-  <svg class="cap" width="92" height="92" viewBox="0 0 64 64"><polygon points="32,10 58,20 32,30 6,20" fill="#FFC83D" stroke="#1F1B3A" stroke-width="2.4" stroke-linejoin="round"/><path d="M18 26v8c0 4 28 4 28 0v-8" fill="#FFC83D" stroke="#1F1B3A" stroke-width="2.4" stroke-linejoin="round"/><path d="M56 21v14" stroke="#1F1B3A" stroke-width="2.4" stroke-linecap="round"/><circle cx="56" cy="38" r="3" fill="#FF6B57" stroke="#1F1B3A" stroke-width="2"/></svg>
-  <span class="stk s1">ATS ✓</span><span class="stk s2">Word ↓</span>
+ <div style="max-width:1160px;margin:0 auto;padding:40px 28px 64px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+  <div style="flex:1 1 440px;min-width:0">
+   <h1 style="margin:16px 0 12px;font-size:50px;line-height:1.5">سيرتك الذاتية، <span style="display:inline-block;line-height:1.35;background:#FFC83D;padding:0 12px;border-radius:12px">جاهزة في دقائق</span></h1>
+   <p style="margin:0 0 24px;font-size:20px;line-height:1.7;color:#4A4668">عبّئ نموذجًا بسيطًا واحصل على سيرة بتنسيق تقرؤه أنظمة التوظيف (ATS)، وحمّلها بصيغة Word. بالعربية أو الإنجليزية، وبدون حساب.</p>
+   <div style="display:flex;flex-wrap:wrap;gap:12px">
+    <a href="app.html" style="background:#6C4CF5;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:14px 28px;border-radius:14px;border:2px solid #1F1B3A;box-shadow:0 4px 0 #1F1B3A">ابدأ سيرتك الآن</a>
+    <a href="#how" style="background:#fff;color:#1F1B3A;text-decoration:none;font-weight:700;font-size:18px;padding:14px 28px;border-radius:14px;border:2px solid #1F1B3A;box-shadow:0 4px 0 #1F1B3A">كيف تعمل؟</a>
+   </div>
+  </div>
+  <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;align-items:center">
+   <div style="position:relative;width:420px;max-width:100%;height:340px;direction:ltr" aria-hidden="true">
+    <div style="position:absolute;inset:14px 18px;background:#E5DEFF;border-radius:46% 54% 40% 60%/55% 45% 55% 45%"></div>
+    <div style="position:absolute;left:196px;top:64px;width:180px;height:220px;background:#FFFDF8;border:2px solid #1F1B3A;border-radius:12px;box-shadow:0 6px 0 #1F1B3A;transform:rotate(7deg);padding:18px;box-sizing:border-box"><div style="height:8px;width:70%;background:#D9D5EA;border-radius:4px;margin-bottom:9px"></div><div style="height:8px;background:#D9D5EA;border-radius:4px;margin-bottom:9px"></div><div style="height:8px;width:80%;background:#D9D5EA;border-radius:4px;margin-bottom:9px"></div><div style="height:8px;width:55%;background:#D9D5EA;border-radius:4px"></div></div>
+    <div style="position:absolute;left:84px;top:40px;width:208px;height:250px;background:#fff;border:2px solid #1F1B3A;border-radius:12px;box-shadow:0 6px 0 #1F1B3A;transform:rotate(-5deg);padding:20px;box-sizing:border-box"><div style="height:14px;width:55%;background:#6C4CF5;border-radius:6px;margin:0 auto 14px"></div><div style="height:8px;background:#D9D5EA;border-radius:4px;margin-bottom:9px"></div><div style="height:8px;width:82%;background:#D9D5EA;border-radius:4px;margin-bottom:14px"></div><div style="height:3px;background:#1F1B3A;opacity:.45;margin-bottom:12px"></div><div style="height:8px;background:#D9D5EA;border-radius:4px;margin-bottom:9px"></div><div style="height:8px;width:65%;background:#D9D5EA;border-radius:4px;margin-bottom:9px"></div><div style="height:8px;width:85%;background:#D9D5EA;border-radius:4px;margin-bottom:14px"></div><div style="height:3px;background:#1F1B3A;opacity:.45;margin-bottom:12px"></div><div style="height:8px;width:70%;background:#D9D5EA;border-radius:4px"></div></div>
+    <svg style="position:absolute;left:44px;top:-4px;transform:rotate(-12deg)" width="116" height="116" viewBox="0 0 64 64"><polygon points="32,10 58,20 32,30 6,20" fill="#FFC83D" stroke="#1F1B3A" stroke-width="2.4" stroke-linejoin="round"/><path d="M18 26v8c0 4 28 4 28 0v-8" fill="#FFC83D" stroke="#1F1B3A" stroke-width="2.4" stroke-linejoin="round"/><path d="M56 21v14" stroke="#1F1B3A" stroke-width="2.4" stroke-linecap="round"/><circle cx="56" cy="38" r="3" fill="#FF6B57" stroke="#1F1B3A" stroke-width="2"/></svg>
+    <span style="position:absolute;left:26px;bottom:46px;background:#12A38C;color:#fff;font-weight:700;font-size:16px;padding:5px 14px;border-radius:99px;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A;transform:rotate(-6deg)">ATS ✓</span>
+    <span style="position:absolute;right:34px;bottom:30px;background:#FF6B57;color:#fff;font-weight:700;font-size:16px;padding:5px 14px;border-radius:99px;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A;transform:rotate(5deg)">Word ↓</span>
+    <div style="position:absolute;right:20px;top:34px;width:46px;height:46px;border-radius:50%;background:#FFC83D;border:2px solid #1F1B3A;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700">★</div>
+   </div>
+   <p style="margin:6px 0 0;font-size:13px;color:#6B6785;text-align:center">رسم توضيحي</p>
+  </div>
+ </div>
+ <div id="how" style="background:#fff;border-top:2px solid #EADFC8;border-bottom:2px solid #EADFC8">
+  <div style="max-width:1160px;margin:0 auto;padding:56px 28px">
+   <h2 style="margin:0 0 28px;font-size:36px">ثلاث خطوات فقط</h2>
+   <div style="display:flex;flex-wrap:wrap;gap:28px"><div style="flex:1 1 260px;min-width:0;display:flex;gap:16px;align-items:flex-start"><div style="flex:none;width:56px;height:56px;border-radius:16px;background:#FFE9A8;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></div><div><h3 style="margin:0 0 4px;font-size:20px">عبّئ بياناتك</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">اكتب بياناتك ومهاراتك وخبراتك في نموذج واحد واضح.</p></div></div><div style="flex:1 1 260px;min-width:0;display:flex;gap:16px;align-items:flex-start"><div style="flex:none;width:56px;height:56px;border-radius:16px;background:#E5DEFF;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div><h3 style="margin:0 0 4px;font-size:20px">شاهد المعاينة</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">تظهر سيرتك مباشرة أثناء الكتابة، وتعدّل ما تريد.</p></div></div><div style="flex:1 1 260px;min-width:0;display:flex;gap:16px;align-items:flex-start"><div style="flex:none;width:56px;height:56px;border-radius:16px;background:#C8F2E8;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg></div><div><h3 style="margin:0 0 4px;font-size:20px">حمّل ملف Word</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">ملف جاهز للتعديل والإرسال، بتنسيق بسيط تقرؤه أنظمة الفرز.</p></div></div></div>
+  </div>
+ </div>
+ <div style="max-width:1160px;margin:0 auto;padding:56px 28px">
+  <h2 style="margin:0 0 28px;font-size:36px">ما الذي ستحصل عليه</h2>
+  <div style="display:flex;flex-wrap:wrap;gap:18px"><div style="flex:1 1 260px;min-width:0;box-sizing:border-box;background:#fff;border:2px solid #EADFC8;border-radius:24px;padding:26px"><div style="flex:none;width:48px;height:48px;border-radius:16px;background:#E5DEFF;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3 style="margin:14px 0 6px;font-size:20px">تنسيق متوافق مع ATS</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">عمود واحد، وعناوين قياسية، وبدون جداول أو أيقونات تربك الأنظمة.</p></div><div style="flex:1 1 260px;min-width:0;box-sizing:border-box;background:#fff;border:2px solid #EADFC8;border-radius:24px;padding:26px"><div style="flex:none;width:48px;height:48px;border-radius:16px;background:#C8F2E8;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3 style="margin:14px 0 6px;font-size:20px">عربي وإنجليزي</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">واجهة وسيرة بالعربية أو الإنجليزية، بتبديل واحد.</p></div><div style="flex:1 1 260px;min-width:0;box-sizing:border-box;background:#fff;border:2px solid #EADFC8;border-radius:24px;padding:26px"><div style="flex:none;width:48px;height:48px;border-radius:16px;background:#FFE9A8;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div><h3 style="margin:14px 0 6px;font-size:20px">خصوصية</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">بياناتك تبقى في متصفحك ولا تُرسل لأي خادم.</p></div><div style="flex:1 1 260px;min-width:0;box-sizing:border-box;background:#fff;border:2px solid #EADFC8;border-radius:24px;padding:26px"><div style="flex:none;width:48px;height:48px;border-radius:16px;background:#FFD5CF;border:2px solid #1F1B3A;box-shadow:0 3px 0 #1F1B3A;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3 style="margin:14px 0 6px;font-size:20px">بدون حساب</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">لا تسجيل ولا بريد. افتح الأداة وابدأ.</p></div></div>
+ </div>
+ <div style="max-width:860px;margin:0 auto;padding:8px 28px 56px;display:flex;flex-direction:column;gap:12px">
+  <h2 style="margin:0 0 12px;font-size:36px">أسئلة شائعة</h2>
+  <div style="background:#fff;border:2px solid #EADFC8;border-radius:20px;padding:20px 24px"><h3 style="margin:0 0 6px;font-size:18px">ما هو ATS؟</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">اختصار Applicant Tracking System، أي «نظام تتبع المتقدمين»: برنامج تستخدمه الشركات لاستقبال السير الذاتية وتخزينها والبحث فيها. يقرأ النص ويوزّعه على حقول (الاسم، الخبرات، التعليم). التنسيق المعقّد، كالجداول والأعمدة المتعددة والصور، قد يجعله يقرأ سيرتك بشكل خاطئ، ولذلك نستخدم تنسيقًا بسيطًا بعمود واحد.</p></div>
+  <div style="background:#fff;border:2px solid #EADFC8;border-radius:20px;padding:20px 24px"><h3 style="margin:0 0 6px;font-size:18px">هل الأداة مجانية؟</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">الأداة مجانية حاليًا. قد تتغير الخطة لاحقًا.</p></div><div style="background:#fff;border:2px solid #EADFC8;border-radius:20px;padding:20px 24px"><h3 style="margin:0 0 6px;font-size:18px">هل تضمن لي مقابلة عمل؟</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">لا. السيرة الجيدة لا تضمن شيئًا، لكن التنسيق المتوافق يزيل مشاكل شائعة مع أنظمة الفرز.</p></div><div style="background:#fff;border:2px solid #EADFC8;border-radius:20px;padding:20px 24px"><h3 style="margin:0 0 6px;font-size:18px">أين تُحفظ بياناتي؟</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#6B6785">في متصفحك فقط، ولا نرسلها لأي خادم.</p></div>
+ </div>
+ <section style="max-width:900px;margin:0 auto;padding:8px 28px 56px"><h2 style="margin:0 0 12px;font-size:28px;line-height:1.5">منشئ سيرة ذاتية مجاني بالعربي والإنجليزي</h2><p style="margin:0 0 12px;font-size:17px;line-height:1.9;color:#4A4668">ResumeGrad موقع يساعدك على كتابة <strong>سيرة ذاتية (CV)</strong> احترافية بنموذج بسيط، ثم تنزيلها بصيغة <strong>Word</strong> أو <strong>PDF</strong>. التنسيق مناسب لأنظمة فرز السير <strong>ATS</strong>: عمود واحد، وعناوين قياسية، وبدون جداول أو صور تربك النظام.</p><p style="margin:0 0 12px;font-size:17px;line-height:1.9;color:#4A4668">يناسب الموقع الخريجين الجدد ومن يبحث عن وظيفة في السعودية والخليج وأمريكا وغيرها، ويدعم <strong>سيرة ذاتية بالعربية</strong> و<strong>Resume بالإنجليزية</strong>. يمكنك أيضًا كتابة <strong>خطاب تقديم (Cover Letter)</strong> من نموذج قصير. بياناتك تبقى في متصفحك، ولا يحتاج الموقع إلى حساب.</p><p dir="ltr" lang="en" style="margin:0;font-size:15px;line-height:1.9;color:#6B6785">Free online resume builder and CV maker with an ATS-friendly template. Create a resume and cover letter in English or Arabic, then download it as a Word or PDF file.</p></section>
+ <div id="start" style="background:#6C4CF5;color:#fff;position:relative;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;width:260px;height:260px;border-radius:50%;background:#7C5FF8;left:-70px;top:-90px"></div><div aria-hidden="true" style="position:absolute;width:130px;height:130px;border-radius:50%;background:#FFC83D;left:170px;bottom:-70px"></div><div aria-hidden="true" style="position:absolute;width:60px;height:60px;border-radius:50%;background:#FF6B57;right:36%;top:22px"></div>
+  <div style="position:relative;max-width:1160px;margin:0 auto;padding:56px 28px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
+   <div style="flex:1 1 420px;min-width:0"><h2 style="margin:0 0 8px;font-size:36px;color:#fff">جرّب الآن، بدون تسجيل</h2><p style="margin:0;font-size:18px;line-height:1.7;color:#E9E3FF">ابدأ بالنموذج، وحمّل سيرتك بصيغة Word.</p></div>
+   <a href="app.html" style="background:#FFC83D;color:#1F1B3A;text-decoration:none;font-weight:700;font-size:18px;padding:14px 30px;border-radius:14px;border:2px solid #1F1B3A;box-shadow:0 4px 0 #1F1B3A">افتح منشئ السيرة</a>
+  </div>
+ </div>
+ <div style="max-width:1160px;margin:0 auto;padding:28px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px;color:#6B6785">
+  <span style="direction:ltr;unicode-bidi:isolate">ResumeGrad</span><span>لا توجد ضمانات توظيف. الأداة تزيل مشاكل التنسيق الشائعة فقط. · <a href="terms.html">سياسة الاستخدام</a> · <a href="contact.html">اتصل بنا</a></span>
  </div>
 </div>
-</header>
-
-<style>
-.wrap{max-width:1180px;margin:18px auto 60px;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
-@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}}
-.card{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:16px}
-.card h2{margin:0 0 10px;font-size:17px;display:flex;align-items:center;gap:8px}
-.card h2 i{width:10px;height:10px;border-radius:50%;display:inline-block}
-.f{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media (max-width:520px){.f{grid-template-columns:1fr}}
-label{display:block;font-size:13px;color:var(--mute);margin-bottom:3px}
-input,textarea,select{width:100%;font:inherit;font-size:15px;color:var(--ink);background:#fffdf8;border:2px solid var(--line);border-radius:12px;padding:8px 10px}
-input:focus,textarea:focus,select:focus{outline:none;border-color:var(--pu)}
-textarea{resize:vertical;min-height:64px}
-.full{grid-column:1/-1}
-.ltr{direction:ltr;text-align:left}
-input[dir=auto],textarea[dir=auto]{text-align:start}
-.entry{border:2px dashed var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
-.hint{font-size:12.5px;color:var(--mute);margin:4px 0 0}
-.btn{font:inherit;font-weight:700;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:12px;padding:8px 14px;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
-.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
-.btn.pri{background:var(--pu);color:#fff}
-.btn.sm{padding:4px 10px;font-size:13px;box-shadow:0 2px 0 var(--ink)}
-.btn.del{border-color:var(--co);color:var(--co);box-shadow:0 2px 0 var(--co)}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-[hidden]{display:none!important}
-.docs{max-width:1180px;margin:14px auto 0;padding:0 20px;display:flex;gap:8px;flex-wrap:wrap}
-.docs button{font:inherit;font-weight:700;font-size:16px;border:2px solid var(--ink);background:#fff;border-radius:14px;padding:8px 20px;cursor:pointer;box-shadow:0 3px 0 var(--ink)}
-.docs button[aria-pressed=true]{background:var(--pu);color:#fff}
-.lsheet{white-space:pre-wrap}
-.tabs{display:flex;gap:6px}
-.tabs button{font:inherit;border:2px solid var(--line);background:#fff;border-radius:99px;padding:3px 14px;cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--ye);border-color:var(--ink);font-weight:700}
-</style>
-<div class="docs"><button id="tabCv" aria-pressed="true">السيرة الذاتية</button><button id="tabLt" aria-pressed="false">خطاب التقديم</button></div>
-<main class="wrap">
- <div class="card" style="grid-column:1/-1">
-  <div class="row" style="justify-content:space-between"><h2><span class="ico" style="background:#E5DEFF"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span>لغة السيرة</h2>
-   <div class="tabs"><button id="langEn" aria-pressed="true">English</button><button id="langAr" aria-pressed="false">العربية</button></div></div>
-  <p class="hint">أغلب أنظمة التوظيف تفضّل الإنجليزية. اكتب بياناتك بلغة السيرة التي اخترتها.</p>
-  <div class="row" style="margin-top:8px"><button class="btn sm" id="sample">جرّب بيانات تجريبية</button><button class="btn sm del" id="clear">مسح الكل</button><label for="fontSel" style="margin:0 6px 0 0;display:inline">الخط</label><select id="fontSel" style="width:auto;padding:4px 10px"><option value="Times New Roman">Times New Roman</option><option value="Georgia">Georgia</option><option value="Cambria">Cambria</option><option value="Garamond">Garamond</option><option value="Calibri">Calibri</option><option value="Arial">Arial</option><option value="Tahoma">Tahoma</option><option value="Verdana">Verdana</option></select></div>
-  <p class="hint">الخط يُطبَّق على ملف Word. ملف PDF يدعم نمطين فقط: Serif (مثل Times) وSans (مثل Arial). للعربي الأفضل Times New Roman أو Arial أو Tahoma.</p>
- </div>
-<section id="form">
- <div class="card"><h2><span class="ico" style="background:#C8F2E8"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span>بيانات التواصل</h2>
-  <div class="f">
-   <div class="full"><label for="name">الاسم الكامل</label><input id="name" dir="auto" autocomplete="name"></div>
-   <div><label for="loc">المدينة والولاية/الدولة</label><input id="loc" dir="auto"></div>
-   <div><label for="phone">الجوال</label><input id="phone" class="ltr" inputmode="tel"></div>
-   <div><label for="email">البريد الإلكتروني</label><input id="email" class="ltr" inputmode="email"></div>
-   <div><label for="link">رابط LinkedIn أو موقعك</label><input id="link" class="ltr"></div>
-  </div></div>
- <div class="card"><h2><span class="ico" style="background:#FFE9A8"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6L12 16.8 6.7 19.6l1.1-6L3.4 9.4l6-.8z"/></svg></span>الملخص والمهارات</h2>
-  <label for="summary">الملخص المهني (سطران أو ثلاثة)</label><textarea id="summary" dir="auto"></textarea>
-  <p class="hint">اذكر مسماك الوظيفي وسنوات خبرتك وأهم مهاراتك، واستعمل كلمات من إعلان الوظيفة.</p>
-  <label for="skills" style="margin-top:10px">المهارات (افصل بينها بفاصلة أو سطر جديد)</label><textarea id="skills" dir="auto"></textarea>
-  <p class="hint">اكتب فقط ما تتقنه فعلًا.</p></div>
- <div class="card"><h2><span class="ico" style="background:#FFD5CF"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></svg></span>الخبرة المهنية</h2><div id="expList"></div><button class="btn sm" id="addExp">+ أضف وظيفة</button></div>
- <div class="card"><h2><span class="ico" style="background:#E5DEFF"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 2 12 2 12 0v-5"/></svg></span>التعليم</h2><div id="eduList"></div><button class="btn sm" id="addEdu">+ أضف شهادة جامعية</button></div>
- <div class="card"><h2><span class="ico" style="background:#C8F2E8"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg></span>الدورات والشهادات</h2>
-  <label for="certs">كل شهادة في سطر (الاسم، الجهة، السنة)</label><textarea id="certs" dir="auto"></textarea></div>
-</section>
-
-<section id="lform" hidden>
- <div class="card"><h2><span class="ico" style="background:#E5DEFF"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>تفاصيل الوظيفة</h2>
-  <p class="hint" style="margin:0 0 10px">الاسم وبيانات التواصل تؤخذ من نموذج السيرة.</p>
-  <div class="f">
-   <div><label for="l_company">الشركة</label><input id="l_company" dir="auto"></div>
-   <div><label for="l_role">المسمى الوظيفي المتقدَّم له</label><input id="l_role" dir="auto"></div>
-   <div><label for="l_manager">اسم مسؤول التوظيف (اختياري)</label><input id="l_manager" dir="auto"></div>
-   <div><label for="l_source">أين وجدت الوظيفة؟ (اختياري)</label><input id="l_source" dir="auto"></div>
-  </div></div>
- <div class="card"><h2><span class="ico" style="background:#FFE9A8"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6L12 16.8 6.7 19.6l1.1-6L3.4 9.4l6-.8z"/></svg></span>محتوى الخطاب</h2>
-  <label for="l_why">لماذا تهتم بهذه الوظيفة أو الشركة؟ (جملة أو جملتان)</label><textarea id="l_why" dir="auto"></textarea>
-  <label for="l_points" style="margin-top:10px">أبرز إنجازات أو مهارات تخدم الوظيفة (كل سطر نقطة)</label><textarea id="l_points" dir="auto"></textarea>
-  <p class="hint">اختر ما يتعلق بإعلان الوظيفة فقط، وأضف أرقامًا إن أمكن.</p></div>
- <div class="card"><h2><span class="ico" style="background:#C8F2E8"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></span>النص النهائي</h2>
-  <label for="l_body">يتولّد تلقائيًا، ويمكنك تعديله مباشرة</label><textarea id="l_body" dir="auto" style="min-height:260px"></textarea>
-  <div class="row" style="margin-top:8px"><button class="btn sm" id="l_regen">إعادة توليد النص</button></div></div>
-</section>
-<style>
-.pv{position:sticky;top:12px}
-@media (max-width:900px){.pv{position:static}}
-.sheet{background:#fff;border:2px solid var(--line);border-radius:6px;padding:28px 30px;box-shadow:0 6px 0 var(--line);font-family:"Times New Roman",Times,"Liberation Serif",serif;color:#1F2937;font-size:13.5px;line-height:1.4;overflow-wrap:anywhere;min-height:300px}
-.sheet h3{margin:14px 0 6px;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #9CA3AF;padding-bottom:2px}
-.sheet .nm{font-size:25px;font-weight:700;text-align:center;margin:0 0 2px}
-.sheet .ct{text-align:center;color:#6B7280;font-size:12.5px}
-.sheet .rl{display:flex;justify-content:space-between;gap:10px;font-weight:700;margin-top:8px}
-.sheet .rl span:last-child{font-weight:400;color:#6B7280;white-space:nowrap}
-.sheet .sb{font-style:italic;color:#6B7280}
-.sheet ul{margin:3px 0 0;padding-inline-start:20px}
-.sheet p{margin:0 0 4px}
-.empty{color:#9CA3AF;text-align:center;padding:60px 10px;font-family:inherit}
-.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.msg{font-size:13px;color:var(--mute);margin:8px 0 0;min-height:20px}
-@page{size:letter;margin:0.6in}
-@media print{body{background:#fff!important;background-image:none!important}header,.docs,.foot,#form,#lform,.wrap>.card,.meter,.bar,.msg{display:none!important}.wrap{display:block;margin:0;padding:0}.pv{position:static}.sheet{border:0;box-shadow:none;padding:0;border-radius:0;min-height:0}}
-</style>
-<section class="pv" id="rpv">
- <div class="meter"><div class="t"><span>اكتمال السيرة</span><span id="pct">0%</span></div><div class="b"><i id="fill"></i></div></div>
- <div class="bar"><button class="btn pri" id="dl">تنزيل Word (.docx)</button><button class="btn" id="dlPdf">تنزيل PDF</button><button class="btn" id="copy">نسخ كنص</button></div>
- <div class="sheet" id="sheet"></div>
- <p class="msg" id="msg" role="status"></p>
-</section>
-<section class="pv" id="lpv" hidden>
- <div class="bar"><button class="btn pri" id="dlL">تنزيل Word (.docx)</button><button class="btn" id="dlLPdf">تنزيل PDF</button><button class="btn" id="copyL">نسخ كنص</button></div>
- <div class="sheet" id="lsheet"></div>
- <p class="msg" id="lmsg" role="status"></p>
-</section>
-</main>
-
-<p class="foot">ResumeGrad · لا توجد ضمانات توظيف. الأداة تزيل مشاكل التنسيق الشائعة فقط.</p>
-<script src="docx.js"></script>
-<script src="jspdf.js"></script>
-<script>
-(function(){
-"use strict";
-var H={en:{summary:"Professional Summary",skills:"Skills",exp:"Professional Experience",edu:"Education",cert:"Certifications"},
-       ar:{summary:"الملخص المهني",skills:"المهارات",exp:"الخبرة المهنية",edu:"التعليم",cert:"الشهادات"}};
-var S={lang:"en",name:"",loc:"",phone:"",email:"",link:"",summary:"",skills:"",certs:"",exp:[],edu:[],letter:{company:"",role:"",manager:"",source:"",why:"",points:"",body:"",dirty:false}};
-var KEY="cvbuilder.v1";
-var $=function(i){return document.getElementById(i)};
-var newExp=function(){return{title:"",company:"",loc:"",from:"",to:"",bullets:""}};
-var newEdu=function(){return{degree:"",school:"",year:""}};
-var lines=function(t){return String(t||"").split(/\r?\n/).map(function(x){return x.trim()}).filter(Boolean)};
-var skillsArr=function(t){return String(t||"").split(/[\n,،;]+/).map(function(x){return x.trim()}).filter(Boolean)};
-var has=function(e){return e.title||e.company||e.bullets};
-var hasEdu=function(e){return e.degree||e.school};
-
-var FONTS={"Times New Roman":1,Georgia:1,Cambria:1,Garamond:1,Calibri:0,Arial:0,Tahoma:0,Verdana:0},FONT="Times New Roman";
-function loadFont(){try{var f=localStorage.getItem("cvbuilder.font");if(f&&f in FONTS)FONT=f}catch(e){}$("fontSel").value=FONT}
-function pdfFam(){return FONTS[FONT]?"times":"helvetica"}
-function applyFont(){var st='"'+FONT+'",'+(FONTS[FONT]?'Times,"Liberation Serif",serif':'Arial,"Liberation Sans",sans-serif');["sheet","lsheet"].forEach(function(i){if($(i))$(i).style.fontFamily=st})}
-$("fontSel").addEventListener("change",function(){FONT=this.value;try{localStorage.setItem("cvbuilder.font",FONT)}catch(e){}applyFont()});
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
-function load(){S.lang=/^ar/i.test(navigator.language||"")?"ar":"en";try{var r=localStorage.getItem(KEY);if(r){var o=JSON.parse(r);if(o&&typeof o==="object"){for(var k in S){if(o[k]!==undefined)S[k]=o[k]}}}}catch(e){}
-  if(!S.letter||typeof S.letter!=="object")S.letter={company:"",role:"",manager:"",source:"",why:"",points:"",body:"",dirty:false};if(!Array.isArray(S.exp)||!S.exp.length)S.exp=[newExp()];if(!Array.isArray(S.edu)||!S.edu.length)S.edu=[newEdu()];}
-
-/* ---------- page language ---------- */
-var EN={"الخط":"Font","الخط يُطبَّق على ملف Word. ملف PDF يدعم نمطين فقط: Serif (مثل Times) وSans (مثل Arial). للعربي الأفضل Times New Roman أو Arial أو Tahoma.":"The font applies to the Word file. PDF supports only two styles: Serif (like Times) and Sans (like Arial). For Arabic, Times New Roman, Arial or Tahoma works best.","السيرة الذاتية":"Resume","خطاب التقديم":"Cover letter","تفاصيل الوظيفة":"Job details","الاسم وبيانات التواصل تؤخذ من نموذج السيرة.":"Your name and contact details come from the resume form.","المسمى الوظيفي المتقدَّم له":"Job title you are applying for","اسم مسؤول التوظيف (اختياري)":"Hiring manager's name (optional)","أين وجدت الوظيفة؟ (اختياري)":"Where did you find the job? (optional)","محتوى الخطاب":"Letter content","لماذا تهتم بهذه الوظيفة أو الشركة؟ (جملة أو جملتان)":"Why are you interested in this job or company? (1–2 sentences)","أبرز إنجازات أو مهارات تخدم الوظيفة (كل سطر نقطة)":"Key achievements or skills for this job (one per line)","اختر ما يتعلق بإعلان الوظيفة فقط، وأضف أرقامًا إن أمكن.":"Pick only what relates to the job posting, and add numbers if you can.","النص النهائي":"Final text","يتولّد تلقائيًا، ويمكنك تعديله مباشرة":"Generated automatically. You can edit it directly.","إعادة توليد النص":"Regenerate text","اكتب اسمك أولًا (في نموذج السيرة).":"Enter your name first (in the resume form).","اكتب نص الخطاب أولًا.":"Write the letter text first.","تنزيل PDF":"Download PDF","تعذّر تحميل مكتبة PDF.":"Could not load the PDF library.","PDF للسيرة العربية غير مدعوم بعد. نزّل ملف Word واحفظه PDF من Word.":"PDF for Arabic resumes is not supported yet. Download the Word file and save it as PDF from Word.","النص يحتوي أحرفًا غير لاتينية لا يدعمها PDF هنا. نزّل ملف Word بدلًا منه.":"The text has non-Latin characters that PDF export does not support here. Download the Word file instead.","بدون حساب":"No account","عربي وإنجليزي":"Arabic & English","بياناتك في متصفحك":"Your data stays in your browser","اكتمال السيرة":"Resume completeness","ResumeGrad · لا توجد ضمانات توظيف. الأداة تزيل مشاكل التنسيق الشائعة فقط.":"ResumeGrad · No hiring guarantees. This tool only removes common formatting problems.","فكرة للسير الذاتية": "Fikra Resumes", "نسخة تجريبية": "Beta", "اصنع سيرتك الذاتية": "Build your resume", "في دقائق": "in minutes", "عبّئ بياناتك واحصل على سيرة بتنسيق يقرؤه نظام فرز السير (ATS). بياناتك تبقى في متصفحك ولا تُرسل لأي خادم.": "Fill in your details and get a resume formatted for applicant tracking systems (ATS). Your data stays in your browser and is never sent to a server.", "لغة السيرة": "Language", "أغلب أنظمة التوظيف تفضّل الإنجليزية. اكتب بياناتك بلغة السيرة التي اخترتها.": "Most employers prefer English resumes. Write your details in the language you choose; this also sets the page language.", "جرّب بيانات تجريبية": "Try sample data", "مسح الكل": "Clear all", "بيانات التواصل": "Contact details", "الاسم الكامل": "Full name", "المدينة والولاية/الدولة": "City, state/country", "الجوال": "Phone", "البريد الإلكتروني": "Email", "رابط LinkedIn أو موقعك": "LinkedIn or website link", "الملخص والمهارات": "Summary and skills", "الملخص المهني (سطران أو ثلاثة)": "Professional summary (2–3 lines)", "اذكر مسماك الوظيفي وسنوات خبرتك وأهم مهاراتك، واستعمل كلمات من إعلان الوظيفة.": "State your job title, years of experience, and key skills. Use words from the job posting.", "المهارات (افصل بينها بفاصلة أو سطر جديد)": "Skills (separate with commas or new lines)", "اكتب فقط ما تتقنه فعلًا.": "List only what you really know.", "الخبرة المهنية": "Professional experience", "+ أضف وظيفة": "+ Add a job", "التعليم": "Education", "+ أضف شهادة جامعية": "+ Add a degree", "الدورات والشهادات": "Courses and certifications", "كل شهادة في سطر (الاسم، الجهة، السنة)": "One per line (name, issuer, year)", "تنزيل Word (.docx)": "Download Word (.docx)", "نسخ كنص": "Copy as text", "طباعة / PDF": "Print / PDF", "أُلغي التنزيل.": "Download cancelled.", "إلى": "To", "من": "From", "ابدأ بفعل وأضف رقمًا إن أمكن، مثل: خفّضت زمن المعالجة 30%.": "Start with an action verb and add a number if you can, e.g. reduced processing time by 30%.", "اضغط مرة ثانية للتأكيد": "Click again to confirm", "اكتب اسمك أولًا.": "Enter your name first.", "الإنجازات (كل سطر نقطة)": "Achievements (one bullet per line)", "التنزيل غير متاح داخل هذه الصفحة المضمّنة. افتح الأداة في صفحة مستقلة.": "Downloads are not available inside this embedded page. Open the tool in its own page.", "الجامعة": "University", "الدرجة والتخصص": "Degree and major", "الشركة": "Company", "المدينة والولاية": "City, state", "المسمى الوظيفي": "Job title", "المعاينة تظهر هنا أثناء الكتابة": "The preview appears here as you type", "بدأ التنزيل.": "Download started.", "تعذّر النسخ. حدّد النص في المعاينة وانسخه يدويًا.": "Copy failed. Select the text in the preview and copy it manually.", "تعذّر تحميل مكتبة Word.": "Could not load the Word library.", "تعذّرت الطباعة.": "Printing failed.", "تم النسخ.": "Copied.", "تم تجهيز الملف.": "File ready.", "حدث خطأ أثناء إنشاء الملف.": "An error occurred while creating the file.", "حذف": "Delete", "سنة التخرج": "Graduation year", "هذه بيانات تجريبية. استبدلها ببياناتك.": "This is sample data. Replace it with your own."};
-function tr(t){return S.lang==="en"&&EN[t]?EN[t]:t}
-var nodes=[];
-(function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE)$/.test(p.nodeName)||p.closest("#sheet")||!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;return/[\u0600-\u06FF]/.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
- var n;while((n=w.nextNode())){nodes.push({n:n,o:n.nodeValue,k:n.nodeValue.trim(),pad:n.nodeValue.match(/^\s*/)[0]+"|"+n.nodeValue.match(/\s*$/)[0]})}})();
-function applyPage(){var en=S.lang==="en";["dlPdf","dlLPdf"].forEach(function(i){if($(i))$(i).hidden=!en});document.documentElement.lang=en?"en":"ar";document.documentElement.dir=en?"ltr":"rtl";
-  nodes.forEach(function(x){var p=x.pad.split("|");x.n.nodeValue=en&&EN[x.k]?p[0]+EN[x.k]+p[1]:x.o});
-  document.title=en?"Free Resume & Cover Letter Builder | ResumeGrad":"أنشئ سيرتك الذاتية وخطاب التقديم مجانًا | ResumeGrad"}
-/* ---------- form ---------- */
-var simple=["name","loc","phone","email","link","summary","skills","certs"];
-function field(label,val,attrs,tag){
-  var d=document.createElement("div");var l=document.createElement("label");l.textContent=tr(label);
-  var i=document.createElement(tag||"input");i.setAttribute("dir","auto");for(var k in attrs)i.setAttribute(k,attrs[k]);i.value=val||"";
-  d.appendChild(l);d.appendChild(i);return d}
-function renderLists(){
-  var el=$("expList");el.textContent="";
-  S.exp.forEach(function(e,n){
-    var box=document.createElement("div");box.className="entry";
-    var g=document.createElement("div");g.className="f";
-    [["المسمى الوظيفي","title"],["الشركة","company"],["المدينة والولاية","loc"]].forEach(function(p){g.appendChild(field(p[0],e[p[1]],{"data-l":"exp","data-n":n,"data-k":p[1]}))});
-    var dt=document.createElement("div");dt.className="f";
-    dt.appendChild(field("من",e.from,{"data-l":"exp","data-n":n,"data-k":"from",class:"ltr"}));
-    dt.appendChild(field("إلى",e.to,{"data-l":"exp","data-n":n,"data-k":"to",class:"ltr"}));
-    g.appendChild(dt);
-    var b=field("الإنجازات (كل سطر نقطة)",e.bullets,{"data-l":"exp","data-n":n,"data-k":"bullets"},"textarea");b.className="full";g.appendChild(b);
-    var h=document.createElement("p");h.className="hint full";h.textContent=tr("ابدأ بفعل وأضف رقمًا إن أمكن، مثل: خفّضت زمن المعالجة 30%.");g.appendChild(h);
-    box.appendChild(g);
-    if(S.exp.length>1){var x=document.createElement("button");x.className="btn sm del";x.textContent=tr("حذف");x.style.marginTop="8px";x.setAttribute("data-del","exp");x.setAttribute("data-n",n);box.appendChild(x)}
-    el.appendChild(box)});
-  el=$("eduList");el.textContent="";
-  S.edu.forEach(function(e,n){
-    var box=document.createElement("div");box.className="entry";var g=document.createElement("div");g.className="f";
-    var a=field("الدرجة والتخصص",e.degree,{"data-l":"edu","data-n":n,"data-k":"degree"});a.className="full";g.appendChild(a);
-    g.appendChild(field("الجامعة",e.school,{"data-l":"edu","data-n":n,"data-k":"school"}));
-    g.appendChild(field("سنة التخرج",e.year,{"data-l":"edu","data-n":n,"data-k":"year",class:"ltr"}));
-    box.appendChild(g);
-    if(S.edu.length>1){var x=document.createElement("button");x.className="btn sm del";x.textContent=tr("حذف");x.style.marginTop="8px";x.setAttribute("data-del","edu");x.setAttribute("data-n",n);box.appendChild(x)}
-    el.appendChild(box)});
-}
-function fillSimple(){simple.forEach(function(k){$(k).value=S[k]||""});
-  $("langEn").setAttribute("aria-pressed",S.lang==="en");$("langAr").setAttribute("aria-pressed",S.lang==="ar")}
-
-/* ---------- preview ---------- */
-function mk(tag,txt,cls){var e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e}
-function contactLine(){return [S.loc,S.phone,S.email,S.link].map(function(x){return String(x||"").trim()}).filter(Boolean).join("  |  ")}
-function renderPreview(){
-  var sh=$("sheet");sh.textContent="";var h=H[S.lang];sh.dir=S.lang==="ar"?"rtl":"ltr";
-  var exp=S.exp.filter(has),edu=S.edu.filter(hasEdu),sk=skillsArr(S.skills),ce=lines(S.certs);
-  if(!S.name&&!S.summary&&!sk.length&&!exp.length&&!edu.length&&!ce.length&&!contactLine()){sh.appendChild(mk("div",tr("المعاينة تظهر هنا أثناء الكتابة"),"empty"));return}
-  sh.appendChild(mk("p",S.name||"","nm"));var c=contactLine();if(c)sh.appendChild(mk("div",c,"ct"));
-  if(S.summary.trim()){sh.appendChild(mk("h3",h.summary));sh.appendChild(mk("p",S.summary.trim()))}
-  if(sk.length){sh.appendChild(mk("h3",h.skills));sh.appendChild(mk("p",sk.join("  •  ")))}
-  if(exp.length){sh.appendChild(mk("h3",h.exp));exp.forEach(function(e){
-    var r=mk("div",undefined,"rl");r.appendChild(mk("span",e.title));r.appendChild(mk("span",[e.from,e.to].filter(Boolean).join(" – ")));sh.appendChild(r);
-    var s=[e.company,e.loc].filter(Boolean).join(", ");if(s)sh.appendChild(mk("div",s,"sb"));
-    var b=lines(e.bullets);if(b.length){var u=mk("ul");b.forEach(function(t){u.appendChild(mk("li",t.replace(/^[•\-\*]\s*/,"")))});sh.appendChild(u)}})}
-  if(edu.length){sh.appendChild(mk("h3",h.edu));edu.forEach(function(e){
-    var r=mk("div",undefined,"rl");r.appendChild(mk("span",e.degree));r.appendChild(mk("span",e.year||""));sh.appendChild(r);
-    if(e.school)sh.appendChild(mk("div",e.school,"sb"))})}
-  if(ce.length){sh.appendChild(mk("h3",h.cert));ce.forEach(function(t){sh.appendChild(mk("p",t))})}
-}
-function meter(){var n=0;if(S.name.trim())n++;if(S.email.trim()||S.phone.trim())n++;if(S.summary.trim())n++;if(skillsArr(S.skills).length)n++;if(S.exp.some(has))n++;if(S.edu.some(hasEdu))n++;
-  var p=Math.round(n/6*100);$("pct").textContent=p+"%";$("fill").style.width=p+"%"}
-function update(){renderPreview();meter();if(typeof renderLetter==="function"&&$("lsheet"))renderLetter();save()}
-
-/* ---------- plain text ---------- */
-function plain(){var h=H[S.lang],o=[];var exp=S.exp.filter(has),edu=S.edu.filter(hasEdu),sk=skillsArr(S.skills),ce=lines(S.certs);
-  if(S.name)o.push(S.name);var c=contactLine();if(c)o.push(c);
-  if(S.summary.trim())o.push("","## "+h.summary,S.summary.trim());
-  if(sk.length)o.push("","## "+h.skills,sk.join(", "));
-  if(exp.length){o.push("","## "+h.exp);exp.forEach(function(e){o.push(e.title+(e.from||e.to?" ("+[e.from,e.to].filter(Boolean).join(" – ")+")":""));var s=[e.company,e.loc].filter(Boolean).join(", ");if(s)o.push(s);lines(e.bullets).forEach(function(t){o.push("- "+t.replace(/^[•\-\*]\s*/,""))});o.push("")})}
-  if(edu.length){o.push("## "+h.edu);edu.forEach(function(e){o.push(e.degree+(e.year?" ("+e.year+")":""));if(e.school)o.push(e.school)})}
-  if(ce.length)o.push("","## "+h.cert,ce.join("\n"));return o.join("\n")}
-
-/* ---------- docx ---------- */
-function buildDoc(){
-  var D=window.docx,F=FONT,INK="1F2937",MUTE="6B7280",rtl=S.lang==="ar",h=H[S.lang];
-  var run=function(t,o){o=o||{};var r={text:t,font:F,size:21,color:INK};for(var k in o)r[k]=o[k];if(rtl)r.rightToLeft=true;return new D.TextRun(r)};
-  var P=function(ch,o){o=o||{};if(rtl)o.bidirectional=true;o.children=ch;return new D.Paragraph(o)};
-  var sec=function(t){return P([run(t.toUpperCase(),{bold:true,size:22})],{spacing:{before:220,after:80},keepNext:true,border:{bottom:{style:D.BorderStyle.SINGLE,size:6,color:"9CA3AF",space:2}}})};
-  var role=function(l,r){return P([run(l,{bold:true}),new D.TextRun({children:[new D.Tab(),r],font:F,size:21,color:MUTE,rightToLeft:rtl})],{spacing:{before:120,after:0},keepNext:true,tabStops:[{type:D.TabStopType.RIGHT,position:10040}]})};
-  var sub=function(t){return P([run(t,{italics:true,color:MUTE})],{spacing:{after:40},keepNext:true})};
-  var bl=function(t){return P([run(t)],{numbering:{reference:"b",level:0},spacing:{after:30}})};
-  var ps=function(t){return P([run(t)],{spacing:{after:60}})};
-  var exp=S.exp.filter(has),edu=S.edu.filter(hasEdu),sk=skillsArr(S.skills),ce=lines(S.certs),c=[];
-  c.push(P([run(S.name||"",{bold:true,size:40})],{alignment:D.AlignmentType.CENTER,spacing:{after:40}}));
-  var cl=contactLine();if(cl)c.push(P([run(cl,{color:MUTE})],{alignment:D.AlignmentType.CENTER}));
-  if(S.summary.trim()){c.push(sec(h.summary));lines(S.summary).forEach(function(t){c.push(ps(t))})}
-  if(sk.length){c.push(sec(h.skills));c.push(ps(sk.join("  •  ")))}
-  if(exp.length){c.push(sec(h.exp));exp.forEach(function(e){c.push(role(e.title,[e.from,e.to].filter(Boolean).join(" – ")));var s=[e.company,e.loc].filter(Boolean).join(", ");if(s)c.push(sub(s));lines(e.bullets).forEach(function(t){c.push(bl(t.replace(/^[•\-\*]\s*/,"")))})})}
-  if(edu.length){c.push(sec(h.edu));edu.forEach(function(e){c.push(role(e.degree,e.year||""));if(e.school)c.push(sub(e.school))})}
-  if(ce.length){c.push(sec(h.cert));ce.forEach(function(t){c.push(ps(t))})}
-  return new D.Document({creator:S.name||"Resume",title:(S.name||"Resume")+" - Resume",
-    styles:{default:{document:{run:{font:F,size:21}}}},
-    numbering:{config:[{reference:"b",levels:[{level:0,format:D.LevelFormat.BULLET,text:"•",alignment:D.AlignmentType.LEFT,style:{paragraph:{indent:{left:360,hanging:220}}}}]}]},
-    sections:[{properties:{page:{size:{width:12240,height:15840},margin:{top:1000,bottom:1000,left:1100,right:1100}}},children:c}]});
-}
-function fname(ext,kind){kind=kind||"Resume";var n=(S.name||"").replace(/[^A-Za-z0-9À-ɏ ]+/g,"").trim().replace(/\s+/g,"_");return(n||kind)+(n?"_"+kind:"")+(ext||".docx")}
-function say(t){$("msg").textContent=tr(t)}
-var dlCap=null;
-async function deliver(blob,name){
-  if(dlCap){try{await dlCap.save({filename:name,data:blob});say("تم تجهيز الملف.");return}catch(e){if(e&&e.code==="declined"){say("أُلغي التنزيل.");return}}}
-  if(window.top!==window.self&&!dlCap){say("التنزيل غير متاح داخل هذه الصفحة المضمّنة. افتح الأداة في صفحة مستقلة.");return}
-  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},4000);say("بدأ التنزيل.")}
-$("dl").addEventListener("click",async function(){
-  if(!window.docx){say("تعذّر تحميل مكتبة Word.");return}
-  if(!S.name.trim()){say("اكتب اسمك أولًا.");$("name").focus();return}
-  try{var blob=await window.docx.Packer.toBlob(buildDoc());await deliver(blob,fname())}catch(e){say("حدث خطأ أثناء إنشاء الملف.")}});
-
-/* ---------- pdf ---------- */
-var BAD=/[^\u0020-\u007E\u00A0-\u00FF\u2013\u2014\u2018\u2019\u201C\u201D\u2022\u2026\n\r\t]/;
-function allText(){return [S.name,S.loc,S.phone,S.email,S.link,S.summary,S.skills,S.certs].concat(S.exp.map(function(e){return [e.title,e.company,e.loc,e.from,e.to,e.bullets].join(" ")}),S.edu.map(function(e){return [e.degree,e.school,e.year].join(" ")})).join(" ")}
-function buildPdf(){
-  var J=window.jspdf.jsPDF,d=new J({unit:"pt",format:"letter"}),W=612,H=792,M=54,R=W-M,CW=R-M,y=M,h=H_(S.lang);
-  function H_(l){return H_map[l]}
-  var ink=[31,41,55],mute=[107,114,128];
-  function font(st,sz,col){d.setFont(pdfFam(),st);d.setFontSize(sz);d.setTextColor.apply(d,col||ink)}
-  function need(n){if(y+n>H-M){d.addPage();y=M}}
-  var LH=1.28;
-  function para(t,sz,st,col,x,w,gap){font(st,sz,col);d.splitTextToSize(t,w).forEach(function(l){need(sz*LH);y+=sz*0.92;d.text(l,x,y);y+=sz*(LH-0.92)});y+=gap||0}
-  var exp=S.exp.filter(has),edu=S.edu.filter(hasEdu),sk=skillsArr(S.skills),ce=lines(S.certs);
-  font("bold",21,ink);y+=18;d.text(S.name||"",W/2,y,{align:"center"});y+=8;
-  var c=contactLine();if(c){font("normal",9.5,mute);y+=11;d.text(d.splitTextToSize(c,CW)[0],W/2,y,{align:"center"});y+=4}
-  function sec(t){need(40);y+=14;font("bold",10.5,ink);y+=10;d.text(t.toUpperCase(),M,y,{charSpace:1});y+=4;d.setDrawColor(156,163,175);d.setLineWidth(0.7);d.line(M,y,R,y);y+=5}
-  function role(l,r){need(34);y+=6;font("bold",10.5,ink);y+=10.5;d.text(l,M,y);font("normal",10,mute);d.text(r||"",R,y,{align:"right"});y+=3}
-  function sub(t){font("italic",10,mute);y+=10.5;d.text(t,M,y);y+=3}
-  function bullet(t){font("normal",10.5,ink);var ls=d.splitTextToSize(t,CW-14);ls.forEach(function(l,i){need(14);y+=10.5*0.95;if(i===0)d.text("\u2022",M+3,y);d.text(l,M+14,y);y+=10.5*(LH-0.95)});y+=1.5}
-  var HD=h;
-  if(S.summary.trim()){sec(HD.summary);para(S.summary.trim().replace(/\s*\n\s*/g," "),10.5,"normal",ink,M,CW,2)}
-  if(sk.length){sec(HD.skills);para(sk.join("  \u2022  "),10.5,"normal",ink,M,CW,2)}
-  if(exp.length){sec(HD.exp);exp.forEach(function(e){role(e.title,[e.from,e.to].filter(Boolean).join(" \u2013 "));var s2=[e.company,e.loc].filter(Boolean).join(", ");if(s2)sub(s2);y+=2;lines(e.bullets).forEach(function(t){bullet(t.replace(/^[\u2022\-\*]\s*/,""))})})}
-  if(edu.length){sec(HD.edu);edu.forEach(function(e){role(e.degree,e.year||"");if(e.school)sub(e.school)})}
-  if(ce.length){sec(HD.cert);ce.forEach(function(t){para(t,10.5,"normal",ink,M,CW,1)})}
-  d.setProperties({title:(S.name||"Resume")+" - Resume"});
-  return d.output("blob")}
-var H_map=H;
-$("dlPdf").addEventListener("click",async function(){
-  if(!window.jspdf){say("تعذّر تحميل مكتبة PDF.");return}
-  if(!S.name.trim()){say("اكتب اسمك أولًا.");$("name").focus();return}
-  if(S.lang==="ar"){say("PDF للسيرة العربية غير مدعوم بعد. نزّل ملف Word واحفظه PDF من Word.");return}
-  if(BAD.test(allText())){say("النص يحتوي أحرفًا غير لاتينية لا يدعمها PDF هنا. نزّل ملف Word بدلًا منه.");return}
-  try{await deliver(buildPdf(),fname(".pdf"))}catch(e){say("حدث خطأ أثناء إنشاء الملف.")}});
-$("copy").addEventListener("click",async function(){try{await navigator.clipboard.writeText(plain());say("تم النسخ.")}catch(e){say("تعذّر النسخ. حدّد النص في المعاينة وانسخه يدويًا.")}});
-if(window.claude&&window.claude.use){window.claude.use("downloads").then(function(d){dlCap=d||null}).catch(function(){})}
-
-/* ---------- events ---------- */
-simple.forEach(function(k){$(k).addEventListener("input",function(){S[k]=this.value;update()})});
-document.addEventListener("input",function(ev){var t=ev.target,l=t.getAttribute&&t.getAttribute("data-l");if(!l)return;S[l][+t.getAttribute("data-n")][t.getAttribute("data-k")]=t.value;update()});
-document.addEventListener("click",function(ev){var t=ev.target.closest&&ev.target.closest("[data-del]");if(!t)return;S[t.getAttribute("data-del")].splice(+t.getAttribute("data-n"),1);renderLists();update()});
-$("addExp").addEventListener("click",function(){S.exp.push(newExp());renderLists();update()});
-$("addEdu").addEventListener("click",function(){S.edu.push(newEdu());renderLists();update()});
-function setLang(l){S.lang=l;delete $("clear").dataset.sure;applyPage();fillSimple();renderLists();say("");autoLetter();renderLetter();update()}
-$("langEn").addEventListener("click",function(){setLang("en")});
-$("langAr").addEventListener("click",function(){setLang("ar")});
-$("clear").addEventListener("click",function(){if(!$("clear").dataset.sure){$("clear").dataset.sure="1";$("clear").textContent=tr("اضغط مرة ثانية للتأكيد");setTimeout(function(){if($("clear").dataset.sure){delete $("clear").dataset.sure;$("clear").textContent=tr("مسح الكل")}},3000);return}
-  var l=S.lang;S={lang:l,name:"",loc:"",phone:"",email:"",link:"",summary:"",skills:"",certs:"",exp:[newExp()],edu:[newEdu()],letter:{company:"",role:"",manager:"",source:"",why:"",points:"",body:"",dirty:false}};delete $("clear").dataset.sure;$("clear").textContent=tr("مسح الكل");fillSimple();renderLists();syncLetterForm();autoLetter();update()});
-$("sample").addEventListener("click",function(){
-  var L=S.lang;S=(L==="ar")?{lang:"ar",name:"نورة الحربي",loc:"الرياض، السعودية",phone:"+966 50 000 0000",email:"noura.example@example.com",link:"linkedin.com/in/noura-example",
-   summary:"محللة بيانات بخبرة 4 سنوات في إعداد التقارير ولوحات المتابعة. متمكنة من SQL وPython وExcel، وأبحث عن وظيفة في تحليل الأعمال.",
-   skills:"SQL، Python، Excel، Tableau، تنظيف البيانات، إعداد التقارير، اختبارات A/B",
-   exp:[{title:"محللة بيانات",company:"شركة تجريبية",loc:"الرياض",from:"مارس 2022",to:"حتى الآن",bullets:"أنشأت لوحات مبيعات أسبوعية تستخدمها 3 فرق.\nأتمتّ التقارير الشهرية ووفّرت نحو 6 ساعات كل شهر.\nدمجت ونظّفت بيانات من 4 مصادر لرفع دقة التقارير."}],
-   edu:[{degree:"بكالوريوس نظم المعلومات",school:"جامعة تجريبية، الرياض",year:"2021"}],certs:"شهادة جوجل لتحليل البيانات، كورسيرا، 2022"}
-  :{lang:"en",name:"Alex Morgan",loc:"Austin, TX",phone:"(555) 010-2030",email:"alex.morgan@example.com",link:"linkedin.com/in/alexmorgan-example",
-   summary:"Data analyst with 4 years of experience in reporting and dashboards. Skilled in SQL, Python, and Excel. Looking for a business analytics role.",
-   skills:"SQL, Python, Excel, Tableau, Data cleaning, Reporting, A/B testing",
-   exp:[{title:"Data Analyst",company:"Sample Company",loc:"Austin, TX",from:"Mar 2022",to:"Present",bullets:"Built weekly sales dashboards used by 3 teams.\nAutomated monthly reports, saving about 6 hours per month.\nCleaned and merged data from 4 sources to improve report accuracy."}],
-   edu:[{degree:"B.S., Information Systems",school:"Sample University, TX",year:"2021"}],certs:"Google Data Analytics Certificate, Coursera, 2022"};
-  S.letter=(S.lang==="ar")?{company:"شركة تجريبية",role:"محلل بيانات",manager:"",source:"لينكدإن",why:"أتابع عمل الشركة في تحليل البيانات وأرغب في المساهمة في فريقها.",points:"أنشأت لوحات مبيعات أسبوعية تستخدمها 3 فرق.\nأتمتّ التقارير الشهرية ووفّرت نحو 6 ساعات كل شهر.",body:"",dirty:false}
-  :{company:"Sample Company",role:"Data Analyst",manager:"",source:"LinkedIn",why:"I follow your work in data-driven reporting and would like to contribute to your team.",points:"Built weekly sales dashboards used by 3 teams.\nAutomated monthly reports, saving about 6 hours per month.",body:"",dirty:false};
-  S.letter.body=genLetter();fillSimple();renderLists();syncLetterForm();renderLetter();update();say("هذه بيانات تجريبية. استبدلها ببياناتك.")});
-
-
-/* ---------- cover letter ---------- */
-var TAB="cv";
-var LF=["company","role","manager","source","why","points"];
-function stripB(t){return t.replace(/^[•\-\*]\s*/,"")}
-function genLetter(){
-  var L=S.letter,en=S.lang==="en",role=L.role.trim(),co=L.company.trim(),mg=L.manager.trim(),src=L.source.trim(),pts=lines(L.points).map(stripB);
-  var date=new Date().toLocaleDateString(en?"en-US":"ar-u-ca-gregory-nu-latn",{year:"numeric",month:"long",day:"numeric"});
-  var o=[date,""];
-  if(en){
-    o.push("Dear "+(mg||"Hiring Manager")+",","");
-    o.push("I am writing to apply for the "+(role||"[Job title]")+" position at "+(co||"[Company]")+"."+(src?" I found the opening on "+src+".":""),"");
-    if(L.why.trim())o.push(L.why.trim(),"");
-    if(pts.length){o.push("Highlights from my experience that relate to this role:");pts.forEach(function(p){o.push("- "+p)});o.push("")}
-    o.push("I would welcome the opportunity to discuss how I can contribute to "+(co||"your team")+". Thank you for your time and consideration.","","Sincerely,",S.name||"");
-  }else{
-    o.push("إلى "+(mg||"مسؤول التوظيف")+"،","","تحية طيبة وبعد،","");
-    o.push("أتقدّم بطلبي لوظيفة "+(role||"[المسمى الوظيفي]")+" في "+(co||"[الشركة]")+"."+(src?" وقد اطّلعت على الإعلان في "+src+".":""),"");
-    if(L.why.trim())o.push(L.why.trim(),"");
-    if(pts.length){o.push("أبرز ما في خبرتي مما يخدم هذه الوظيفة:");pts.forEach(function(p){o.push("- "+p)});o.push("")}
-    o.push("يسعدني أن أناقش معكم كيف أستطيع أن أضيف إلى "+(co||"فريقكم")+". شكرًا لكم على وقتكم واهتمامكم.","","وتفضّلوا بقبول فائق الاحترام،",S.name||"");
-  }
-  return o.join("\n");
-}
-function autoLetter(){if(!S.letter.dirty){S.letter.body=genLetter();var b=$("l_body");if(b)b.value=S.letter.body}}
-function syncLetterForm(){LF.forEach(function(k){$("l_"+k).value=S.letter[k]||""});$("l_body").value=S.letter.body||""}
-function blocks(t){return String(t||"").split(/\n\s*\n/).map(function(b){return b.split("\n").map(function(x){return x.replace(/\s+$/,"")}).filter(function(x){return x.trim()})}).filter(function(b){return b.length})}
-function isBul(b){return b.every(function(x){return /^-\s/.test(x)})}
-function renderLetter(){
-  var sh=$("lsheet");sh.textContent="";sh.dir=S.lang==="ar"?"rtl":"ltr";
-  if(!S.letter.body.trim()&&!S.name){sh.appendChild(mk("div",tr("المعاينة تظهر هنا أثناء الكتابة"),"empty"));return}
-  sh.appendChild(mk("p",S.name||"","nm"));var c=contactLine();if(c)sh.appendChild(mk("div",c,"ct"));
-  var wrap=mk("div");wrap.style.marginTop="18px";
-  blocks(S.letter.body).forEach(function(b){
-    if(isBul(b)){var u=mk("ul");b.forEach(function(x){u.appendChild(mk("li",x.replace(/^-\s/,"")))});wrap.appendChild(u)}
-    else{var p=mk("p",b.join("\n"));p.style.whiteSpace="pre-line";p.style.margin="0 0 12px";wrap.appendChild(p)}});
-  sh.appendChild(wrap);
-}
-function letterPlain(){return [S.name,contactLine()].filter(Boolean).join("\n")+"\n\n"+S.letter.body}
-function lsay(t){$("lmsg").textContent=tr(t)}
-function showTab(t){TAB=t;$("form").hidden=t!=="cv";$("rpv").hidden=t!=="cv";$("lform").hidden=t!=="lt";$("lpv").hidden=t!=="lt";
-  $("tabCv").setAttribute("aria-pressed",t==="cv");$("tabLt").setAttribute("aria-pressed",t==="lt");if(t==="lt"){autoLetter();renderLetter()}}
-LF.forEach(function(k){$("l_"+k).addEventListener("input",function(){S.letter[k]=this.value;autoLetter();renderLetter();save()})});
-$("l_body").addEventListener("input",function(){S.letter.body=this.value;S.letter.dirty=true;renderLetter();save()});
-$("l_regen").addEventListener("click",function(){S.letter.dirty=false;autoLetter();renderLetter();save()});
-$("tabCv").addEventListener("click",function(){showTab("cv")});
-$("tabLt").addEventListener("click",function(){showTab("lt")});
-$("copyL").addEventListener("click",async function(){try{await navigator.clipboard.writeText(letterPlain());lsay("تم النسخ.")}catch(e){lsay("تعذّر النسخ. حدّد النص في المعاينة وانسخه يدويًا.")}});
-function buildLetterDoc(){
-  var D=window.docx,F=FONT,INK="1F2937",MUTE="6B7280",rtl=S.lang==="ar";
-  var run=function(t,o){o=o||{};var r={text:t,font:F,size:22,color:INK};for(var k in o)r[k]=o[k];if(rtl)r.rightToLeft=true;return new D.TextRun(r)};
-  var P=function(ch,o){o=o||{};if(rtl)o.bidirectional=true;o.children=ch;return new D.Paragraph(o)};
-  var c=[P([run(S.name||"",{bold:true,size:36})],{alignment:D.AlignmentType.CENTER,spacing:{after:40}})];
-  var cl=contactLine();if(cl)c.push(P([run(cl,{color:MUTE,size:21})],{alignment:D.AlignmentType.CENTER,spacing:{after:320}}));
-  blocks(S.letter.body).forEach(function(b){
-    if(isBul(b))b.forEach(function(x){c.push(P([run(x.replace(/^-\s/,""))],{numbering:{reference:"b",level:0},spacing:{after:40}}))});
-    else{var ch=[];b.forEach(function(x,i){ch.push(run(x,i?{break:1}:{}))});c.push(P(ch,{spacing:{after:200}}))}});
-  return new D.Document({creator:S.name||"Letter",title:(S.name||"Cover letter")+" - Cover letter",styles:{default:{document:{run:{font:F,size:22}}}},
-    numbering:{config:[{reference:"b",levels:[{level:0,format:D.LevelFormat.BULLET,text:"•",alignment:D.AlignmentType.LEFT,style:{paragraph:{indent:{left:540,hanging:260}}}}]}]},
-    sections:[{properties:{page:{size:{width:12240,height:15840},margin:{top:1200,bottom:1200,left:1300,right:1300}}},children:c}]});
-}
-function buildLetterPdf(){
-  var J=window.jspdf.jsPDF,d=new J({unit:"pt",format:"letter"}),W=612,Hh=792,M=64,CW=W-2*M,y=M,ink=[31,41,55],mute=[107,114,128],sz=11,LH=1.4;
-  function need(n){if(y+n>Hh-M){d.addPage();y=M}}
-  d.setFont(pdfFam(),"bold");d.setFontSize(20);d.setTextColor.apply(d,ink);y+=16;d.text(S.name||"",W/2,y,{align:"center"});y+=6;
-  var cl=contactLine();if(cl){d.setFont(pdfFam(),"normal");d.setFontSize(9.5);d.setTextColor.apply(d,mute);y+=12;d.text(d.splitTextToSize(cl,CW)[0],W/2,y,{align:"center"});y+=4}
-  y+=22;
-  function line(t,x,w){d.splitTextToSize(t,w).forEach(function(l){need(sz*LH);y+=sz*0.95;d.text(l,x,y);y+=sz*(LH-0.95)})}
-  d.setFont(pdfFam(),"normal");d.setFontSize(sz);d.setTextColor.apply(d,ink);
-  blocks(S.letter.body).forEach(function(b){
-    if(isBul(b)){b.forEach(function(x){var ls=d.splitTextToSize(x.replace(/^-\s/,""),CW-16);ls.forEach(function(l,i){need(sz*LH);y+=sz*0.95;if(i===0)d.text("•",M+4,y);d.text(l,M+16,y);y+=sz*(LH-0.95)});y+=2});y+=8}
-    else{b.forEach(function(x){line(x,M,CW)});y+=10}});
-  d.setProperties({title:(S.name||"Cover letter")+" - Cover letter"});
-  return d.output("blob");
-}
-async function deliverL(blob,name){var m=$("msg");var old=$("msg");
-  // reuse deliver but route messages to the letter status line
-  var keep=say;try{say=function(t){lsay(t)};await deliver(blob,name)}finally{say=keep}}
-$("dlL").addEventListener("click",async function(){
-  if(!window.docx){lsay("تعذّر تحميل مكتبة Word.");return}
-  if(!S.name.trim()){lsay("اكتب اسمك أولًا (في نموذج السيرة).");return}
-  if(!S.letter.body.trim()){lsay("اكتب نص الخطاب أولًا.");return}
-  try{await deliverL(await window.docx.Packer.toBlob(buildLetterDoc()),fname(".docx","CoverLetter"))}catch(e){lsay("حدث خطأ أثناء إنشاء الملف.")}});
-$("dlLPdf").addEventListener("click",async function(){
-  if(!window.jspdf){lsay("تعذّر تحميل مكتبة PDF.");return}
-  if(!S.name.trim()){lsay("اكتب اسمك أولًا (في نموذج السيرة).");return}
-  if(!S.letter.body.trim()){lsay("اكتب نص الخطاب أولًا.");return}
-  if(S.lang==="ar"){lsay("PDF للسيرة العربية غير مدعوم بعد. نزّل ملف Word واحفظه PDF من Word.");return}
-  if(BAD.test(S.name+" "+contactLine()+" "+S.letter.body)){lsay("النص يحتوي أحرفًا غير لاتينية لا يدعمها PDF هنا. نزّل ملف Word بدلًا منه.");return}
-  try{await deliverL(buildLetterPdf(),fname(".pdf","CoverLetter"))}catch(e){lsay("حدث خطأ أثناء إنشاء الملف.")}});
-load();loadFont();applyFont();applyPage();fillSimple();renderLists();renderPreview();meter();syncLetterForm();autoLetter();renderLetter();
-})();
-</script>
-</body>
-</html>
+</body></html>
