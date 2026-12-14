@@ -15,7 +15,7 @@
 <div style="background:#fff;border:2px solid #EADFC8;border-radius:20px;padding:24px 28px;margin-bottom:16px">
 <h2 style="margin:0 0 6px;font-size:22px">أرسل رسالة</h2>
 <p style="margin:0 0 16px;font-size:16px;line-height:1.8;color:#6B6785">سيفتح النموذج تطبيق البريد في جهازك برسالة جاهزة.</p>
-<form action="mailto:almutairi@gmail.com" method="post" enctype="text/plain">
+<form id="cf">
 <input name="name" placeholder="الاسم" style="width:100%;box-sizing:border-box;border:2px solid #EADFC8;border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;margin-bottom:12px;background:#FFFDF8">
 <input name="email" type="email" placeholder="بريدك الإلكتروني" dir="auto" style="width:100%;box-sizing:border-box;border:2px solid #EADFC8;border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;margin-bottom:12px;background:#FFFDF8">
 <select name="topic" style="width:100%;box-sizing:border-box;border:2px solid #EADFC8;border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;margin-bottom:12px;background:#FFFDF8"><option>مشكلة في الأداة</option><option>اقتراح ميزة</option><option>سؤال عام</option></select>
@@ -27,4 +27,9 @@
 </div>
 <div style="max-width:1160px;margin:0 auto;padding:28px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px;color:#6B6785"><span style="direction:ltr;unicode-bidi:isolate">ResumeGrad</span><span><a href="terms.html">سياسة الاستخدام</a> · <a href="contact.html">اتصل بنا</a></span></div>
 </div>
+<script>
+document.getElementById("cf").addEventListener("submit",function(e){e.preventDefault();var f=e.target,v=function(n){return f.elements[n].value.trim()};
+var body="الاسم: "+v("name")+"\nالبريد: "+v("email")+"\n\n"+v("message");
+location.href="mailto:contact@resumegrad.com?subject="+encodeURIComponent("ResumeGrad: "+v("topic"))+"&body="+encodeURIComponent(body)});
+</script>
 </body></html>
